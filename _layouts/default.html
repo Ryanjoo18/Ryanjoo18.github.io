@@ -17,12 +17,16 @@
         {% else %}
         <p class="site-name"><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></p>
         {% endif %}
-        <p class="contact"><a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a></p>
+        <p class="contact">{{ site.email | escape }}</p>
       </header>
       <main id="content"{% if page.home %} class="home"{% endif %}>
         {% unless page.home %}<h1>{{ page.title | escape }}</h1>{% endunless %}
         {{ content }}
       </main>
+      <p class="site-credit">
+        Created using <a href="https://jekyllrb.com/">Jekyll</a> and hosted on
+        <a href="https://pages.github.com/">GitHub Pages</a>.
+      </p>
     </div>
   </body>
 </html>
